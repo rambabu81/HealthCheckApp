@@ -1,13 +1,8 @@
 ﻿using ServerHealthMonitorWinForms.Model;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace ServerHealthMonitorWinForms.Form
 {
-    public class MainForm : Form
+    public class MainForm : System.Windows.Forms.Form
     {
         private readonly DataGridView _grid;
         private readonly Button _btnCheckNow;
