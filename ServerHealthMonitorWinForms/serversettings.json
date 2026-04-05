@@ -1,0 +1,19 @@
+{
+  "Services": [
+    {
+      "Name": "User API",
+      "Environment": "Prod",
+      "HealthCheckUrl": "https://yourdomain.com/api/health"
+    },
+    {
+      "Name": "Payments API",
+      "Environment": "QA",
+      "HealthCheckUrl": "https://qa.yourdomain.com/health"
+    },
+    {
+      "Name": "Orders API",
+      "Environment": "UAT",
+      "HealthCheckUrl": "https://uat.yourdomain.com/orders/health"
+    }
+  ]
+}
